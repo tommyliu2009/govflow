@@ -115,3 +115,8 @@ footer .rhad a{color:var(--link)}footer .rhad strong{color:var(--ink)}
  table.stack td{border:0;padding:2px 12px;text-align:left;min-width:0;white-space:normal}
  table.stack td[data-l]::before{content:attr(data-l) "：";color:var(--sub);font-size:12.5px}
 }
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.chips a{display:inline-block;border:1px solid var(--gold);color:var(--gold-d);background:var(--card);border-radius:99px;padding:2px 12px;font-size:13px;line-height:1.7;text-decoration:none}.chips a:hover{background:var(--gold-l)}
+.list.news li .badge{vertical-align:middle}
+details>summary{cursor:pointer;color:var(--link);margin:8px 0}
+h3[id]{scroll-margin-top:8px}
+h1.slogan{font-size:clamp(30px,6.5vw,46px);line-height:1.25;color:var(--gold-d);letter-spacing:.04em;margin:.3em 0 .35em}

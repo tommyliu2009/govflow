@@ -125,3 +125,5 @@ footer .rhad a{color:var(--link)}footer .rhad strong{color:var(--ink)}
 details>summary{cursor:pointer;color:var(--link);margin:8px 0}
 h3[id]{scroll-margin-top:8px}
 h1.slogan{font-size:clamp(30px,6.5vw,46px);line-height:1.25;color:var(--gold-d);letter-spacing:.04em;margin:.3em 0 .35em}
+.chips a[aria-current]{background:var(--gold-d);border-color:var(--gold-d);color:#fffdf8}
+.area{display:flex;gap:10px;align-items:baseline;margin:6px 0}.area>b{flex:0 0 3em;font-size:13px;color:var(--sub)}.area .chips{margin:0}

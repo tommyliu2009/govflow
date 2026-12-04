@@ -56,7 +56,7 @@ if(R&&$('#radar')){
  var saved='';try{saved=localStorage.getItem('gf_kw')||''}catch(e){}rk.value=saved;
  function go(){
   var t=R.themes.find(function(x){return x.id===th.value}),re=t?new RegExp(t.re,'i'):null,ws=words(rk.value),type=ty.value,scope=sc.value;
-  var rows=R.rows.filter(function(r){var s=r.n+' '+r.p+' '+r.a;if(re&&!re.test(r.n+' '+r.p))return false;if(scope&&r.m!==scope)return false;if(type==='new'&&r.k!=='new')return false;if(type==='up'&&!(r.k==='cont'&&r.c>0))return false;if(type==='multi'&&!r.t)return false;return hasAll(s,ws)});
+  var rows=R.rows.filter(function(r){var s=r.n+' '+r.p+' '+r.a;if(re&&!re.test(r.n+' '+r.p))return false;if(t&&t.ex&&new RegExp(t.ex).test(r.n))return false;if(scope&&r.m!==scope)return false;if(type==='new'&&r.k!=='new')return false;if(type==='up'&&!(r.k==='cont'&&r.c>0))return false;if(type==='multi'&&!r.t)return false;return hasAll(s,ws)});
   rows.sort(function(a,b){return type==='up'?b.c-a.c:b.v-a.v});$('#n-radar').textContent=rows.length;
   fill($('#r-radar'),rows,function(r){var b=[];if(r.k==='new')b.push(['116 年度新增','new']);if(r.t)b.push(['總經費 '+money(r.t),'']);if(r.x)b.push(['含撥補或移轉','warn']);
    return item(r.n,r.u,r.m+'｜'+r.a+'｜'+r.p+'｜本年度 '+money(r.v)+(r.c?'｜較上年度'+(r.c>0?'增 ':'減 ')+money(Math.abs(r.c)):''),b)},20);

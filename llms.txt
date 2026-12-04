@@ -2,6 +2,9 @@
 
 把政府公開的預算、標案與補助資料整理成申請與承接機會。由仁禾管理顧問建置與維護。不是政府網站，數字以官方公告為準。
 
+- 使用指南：https://web24.subsidyking.tw/guide.html
+- 常見問答：https://web24.subsidyking.tw/faq.html
+- 預算名詞解釋：https://web24.subsidyking.tw/glossary.html
 - 金流地圖：https://web24.subsidyking.tw/flow/index.html
 - 台中與彰化：https://web24.subsidyking.tw/local/index.html
 - 主題：https://web24.subsidyking.tw/themes/index.html

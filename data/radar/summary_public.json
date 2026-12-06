@@ -1,0 +1,185 @@
+{
+ "generated_at": "2026-12-07T00:14:31+08:00",
+ "asof": "2026-12-07",
+ "counties": [
+  "臺中市",
+  "雲林縣",
+  "高雄市"
+ ],
+ "sources": [
+  {
+   "name": "標案王（資料來自政府電子採購網公告，經 pcc-api.openfun.app 鏡像）",
+   "updated": "2026-12-04"
+  },
+  {
+   "name": "補助王（彙整各政府機關公告）",
+   "updated": "2026-12-06"
+  },
+  {
+   "name": "行政院主計總處「116年度中央政府總預算案－預算表」",
+   "updated": "2026-12-07",
+   "url": "https://data.gov.tw/dataset/179102"
+  },
+  {
+   "county": "臺中市",
+   "name": "臺中市 116年度總預算書",
+   "status": "只有總說明（重要政策項目與機關別總額）；科目層級預算書尚未取得",
+   "url": "https://www.dbas.taichung.gov.tw/media/1438488/116%E5%B9%B4%E5%BA%A6%E8%87%BA%E4%B8%AD%E5%B8%82%E7%B8%BD%E9%A0%90%E7%AE%97%E6%A1%88%E7%B8%BD%E8%AA%AA%E6%98%8E.pdf",
+   "documents": [
+    {
+     "kind": "summary",
+     "url": "https://www.dbas.taichung.gov.tw/media/1438488/116%E5%B9%B4%E5%BA%A6%E8%87%BA%E4%B8%AD%E5%B8%82%E7%B8%BD%E9%A0%90%E7%AE%97%E6%A1%88%E7%B8%BD%E8%AA%AA%E6%98%8E.pdf"
+    }
+   ]
+  },
+  {
+   "county": "雲林縣",
+   "name": "雲林縣 116年度總預算書",
+   "status": "已解析116年度總預算（法定預算）歲出機關別預算表到分支計畫；已讀到議會審議書",
+   "url": "https://accounting.yunlin.gov.tw/News.aspx?n=1100&sms=9562&_CSN=451",
+   "documents": [
+    {
+     "kind": "enacted",
+     "url": "https://accounting.yunlin.gov.tw/News.aspx?n=1100&sms=9562&_CSN=451"
+    },
+    {
+     "kind": "review",
+     "url": "https://ws.yunlin.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNjA2L3JlbGZpbGUvMC8zNTkyNy80OGU0YTc4Zi01ODUyLTRkNWItOGU3YS1iNjY4YThmMjc4MTMucGRm&n=MTE25bm05bqm6Zuy5p6X57ij57i96aCQ566X5qGI5a%2Bp6K2w5pu4LnBkZg%3D%3D&icon=.pdf"
+    },
+    {
+     "kind": "proposal",
+     "url": "https://accounting.yunlin.gov.tw/News.aspx?n=1100&sms=9562&_CSN=451"
+    }
+   ]
+  },
+  {
+   "county": "高雄市",
+   "name": "高雄市 116年度總預算書",
+   "status": "已解析116年度總預算案歲出機關別預算表到分支計畫；尚無議會審定文件",
+   "url": "https://kcgdg.kcg.gov.tw/CWSSLWEB/Attachment/Download.ashx?VP_FileName=(%e6%8e%9b%e7%b6%b2)116%e5%b9%b4%e5%ba%a6%e7%b8%bd%e9%a0%90%e7%ae%97%e6%a1%88.pdf&VP_LinkSheetName=SDB_BookLCatalog&VP_LinkUID=28216",
+   "documents": [
+    {
+     "kind": "proposal",
+     "url": "https://kcgdg.kcg.gov.tw/CWSSLWEB/Attachment/Download.ashx?VP_FileName=(%e6%8e%9b%e7%b6%b2)116%e5%b9%b4%e5%ba%a6%e7%b8%bd%e9%a0%90%e7%ae%97%e6%a1%88.pdf&VP_LinkSheetName=SDB_BookLCatalog&VP_LinkUID=28216"
+    }
+   ]
+  }
+ ],
+ "units": {
+  "金額": "元（預算原單位千元已換算；招標＝公告預算金額，決標＝總決標金額，編列／審定＝預算數；查不到留空）",
+  "日期": "YYYY-MM-DD"
+ },
+ "downstream_note": "「可能下游採購」為規則推論，非官方資料",
+ "total": 173,
+ "by_county": {
+  "全國（中央）": 99,
+  "臺中市": 26,
+  "雲林縣": 7,
+  "高雄市": 41
+ },
+ "by_stage": {
+  "編列": 162,
+  "審定": 6,
+  "招標": 5,
+  "決標": 0,
+  "流標／無法決標": 0
+ },
+ "by_category": {
+  "資訊／數位轉型": 99,
+  "教育訓練": 22,
+  "活動": 53
+ },
+ "by_confidence": {
+  "低": 173
+ },
+ "by_source": {
+  "預算": 168,
+  "補助": 5,
+  "標案": 0
+ },
+ "county_category_stage": {
+  "全國（中央）｜教育訓練｜招標": 2,
+  "全國（中央）｜教育訓練｜編列": 10,
+  "全國（中央）｜活動｜招標": 1,
+  "全國（中央）｜活動｜編列": 9,
+  "全國（中央）｜資訊／數位轉型｜招標": 1,
+  "全國（中央）｜資訊／數位轉型｜編列": 76,
+  "臺中市｜教育訓練｜編列": 1,
+  "臺中市｜活動｜編列": 15,
+  "臺中市｜資訊／數位轉型｜編列": 10,
+  "雲林縣｜教育訓練｜審定": 1,
+  "雲林縣｜活動｜審定": 3,
+  "雲林縣｜活動｜招標": 1,
+  "雲林縣｜資訊／數位轉型｜審定": 2,
+  "高雄市｜教育訓練｜編列": 8,
+  "高雄市｜活動｜編列": 24,
+  "高雄市｜資訊／數位轉型｜編列": 10
+ },
+ "county_stage": {
+  "全國（中央）": {
+   "編列": 95,
+   "審定": 0,
+   "招標": 4,
+   "決標": 0,
+   "流標／無法決標": 0
+  },
+  "臺中市": {
+   "編列": 26,
+   "審定": 0,
+   "招標": 0,
+   "決標": 0,
+   "流標／無法決標": 0
+  },
+  "雲林縣": {
+   "編列": 0,
+   "審定": 6,
+   "招標": 1,
+   "決標": 0,
+   "流標／無法決標": 0
+  },
+  "高雄市": {
+   "編列": 41,
+   "審定": 0,
+   "招標": 0,
+   "決標": 0,
+   "流標／無法決標": 0
+  }
+ },
+ "stages": [
+  "編列",
+  "審定",
+  "招標",
+  "決標",
+  "流標／無法決標"
+ ],
+ "categories": [
+  "資訊／數位轉型",
+  "教育訓練",
+  "活動"
+ ],
+ "notes": [
+  "臺中市單位預算書尚未取得，臺中市標案暫時無法對應科目"
+ ],
+ "hit_rate": {
+  "min_sample": 10,
+  "alerts": {
+   "count": 0,
+   "hits": 0,
+   "enough": false,
+   "lead_enough": false,
+   "hit_rate": null,
+   "avg_lead_days": null
+  },
+  "conversion": {
+   "tracked": 0,
+   "converted": 0,
+   "enough": false,
+   "rate": null
+  },
+  "deal_amount": {
+   "count": 0,
+   "enough": false,
+   "total": null
+  }
+ }
+}

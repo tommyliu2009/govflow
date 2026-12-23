@@ -1,6 +1,6 @@
 # 政府金流網｜政府支出金流分析
 
-把政府公開的預算、標案與補助資料整理成申請與承接機會。由仁禾管理顧問建置與維護。不是政府網站，數字以官方公告為準。
+把政府公開的預算、標案與補助資料整理成申請與承接機會。由仁禾資訊管理建置與維護。不是政府網站，數字以官方公告為準。
 
 - 使用指南：https://moneyflow.tw/guide.html
 - 常見問答：https://moneyflow.tw/faq.html
@@ -13,6 +13,6 @@
 - 新聞區（預算審查新聞）：https://moneyflow.tw/news.html
 - 資料與方法：https://moneyflow.tw/about.html
 
-聯絡：仁禾管理顧問
+聯絡：仁禾資訊管理
 tommyliu2009@gmail.com
 LINE 官方帳號：tommyliu2009 https://line.me/ti/p/~tommyliu2009

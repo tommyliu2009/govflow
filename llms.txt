@@ -12,7 +12,22 @@
 - 商機雷達：https://moneyflow.tw/radar.html
 - 新聞區（預算審查新聞）：https://moneyflow.tw/news.html
 - 資料與方法：https://moneyflow.tw/about.html
+- 中央單位：https://moneyflow.tw/central/
+- 歷史年度：https://moneyflow.tw/history/
+- 補助專區：https://moneyflow.tw/subsidies.html
+- 商機行事曆：https://moneyflow.tw/calendar.html
 
-聯絡：仁禾資訊管理
-tommyliu2009@gmail.com
-LINE 官方帳號：tommyliu2009 https://line.me/ti/p/~tommyliu2009
+## 資料來源
+- 行政院主計總處：中央政府總預算案預算表、分析表與歲出用途別樞紐分析表，以及直轄市及縣(市)總預算彙編
+- 各縣市政府主計處：縣市總預算資料
+- 標案王（政府電子採購網公告彙整）與補助王（補助資料庫）
+- 中央與開放資料平臺檔案依「政府資料開放授權條款－第1版」利用；計算方法與限制見 https://moneyflow.tw/about.html
+
+## 姊妹站
+- [補助王](https://www.subsidyking.tw/)
+- [標案王](https://www.bidking.tw/)
+
+## 維護與聯絡
+- 維護單位：仁禾資訊管理
+- Email：tommyliu2009@gmail.com
+- Line 帳號：tommyliu2009
